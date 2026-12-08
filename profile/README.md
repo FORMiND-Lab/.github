@@ -10,16 +10,16 @@ The lab is led by Dr. Min Li and affiliated with the National EDA Innovation Cen
 
 | Project | What you'll find |
 | --- | --- |
-| [EquivFusion](https://github.com/FORMiND-Lab/EquivFusion) | A CIRCT/MLIR-based toolchain for equivalence checking from algorithmic models to netlists. |
+| [EquivFusion](https://github.com/FORMiND-Lab/EquivFusion) (FSE 2026 Tool Demo) | A CIRCT/MLIR-based toolchain for equivalence checking from algorithmic models to netlists. |
 | [NetX](https://github.com/FORMiND-Lab/NetX) | An agent-assisted tool that recovers behavioral RTL from combinational gate-level netlists and formally checks its equivalence. |
 
 ## Papers and research artifacts
 
 | Project | What you'll find |
 | --- | --- |
-| [SECL](https://github.com/FORMiND-Lab/SECL) | Code and data for learning functional representations of Boolean circuits from SAT-proven signed equivalences. |
-| [ReCAP](https://github.com/FORMiND-Lab/ReCAP) | A DATE 2027 research prototype for multi-property hardware bug finding that reuses counterexamples across properties. |
-| [BEAM](https://github.com/FORMiND-Lab/BEAM) | The DATE 2027 binary artifact for verifying arithmetic multipliers with symbolic computer algebra and beam search. |
+| [SECL](https://github.com/FORMiND-Lab/SECL) (IWLS 2026) | Code and data for learning functional representations of Boolean circuits from SAT-proven signed equivalences. |
+| [ReCAP](https://github.com/FORMiND-Lab/ReCAP) (DATE 2027) | A research prototype for multi-property hardware bug finding that reuses counterexamples across properties. |
+| [BEAM](https://github.com/FORMiND-Lab/BEAM) (DATE 2027) | The binary artifact for verifying arithmetic multipliers with symbolic computer algebra and beam search. |
 
 ## Get in touch
 
