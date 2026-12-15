@@ -1,26 +1,20 @@
-<div align="center">
-  <a href="https://formind.netlify.app/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/formind-wordmark-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/formind-wordmark-light.svg">
-      <img src="assets/formind-wordmark-light.svg" alt="FORMiND" width="320">
-    </picture>
-  </a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/formind-logo-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/formind-logo-light.png">
+  <img align="right" src="assets/formind-logo-light.png" alt="FORMiND Lab" width="235" hspace="16">
+</picture>
 
-  <h3>Formal Methods and Intelligent Design Laboratory</h3>
+<h3>Formal Methods and Intelligent Design Laboratory</h3>
 
-  <p>
-    <a href="https://formind.netlify.app/"><img src="https://img.shields.io/badge/Website-formind.netlify.app-5794BA?style=flat-square&labelColor=191E2B" alt=""></a>
-  </p>
-</div>
-
----
-
-## About Us
+<p>
+  <a href="https://formind.netlify.app/"><img src="https://img.shields.io/badge/Website-formind.netlify.app-5794BA?style=flat-square&labelColor=191E2B" alt=""></a>
+</p>
 
 Welcome to the Formal Methods and Intelligent Design Laboratory (**FORMiND Lab**), led by [Prof. Min Li](https://formind.netlify.app/author/li-min-%E6%9D%8E%E6%97%BB/). Established in June 2025, FORMiND Lab is affiliated with both [NCTIEDA](https://www.nctieda.com/) and the [School of Integrated Circuits at Southeast University](https://ic.seu.edu.cn/); our research group is primarily based in Nanjing and Shenzhen, China.
 
 FORMiND Lab prioritizes **solid end-to-end improvements** in hardware design and verification, moving beyond paper/slide-only "breakthroughs". Ultimately, our goal is to empower China's domestic hardware formal verification tools (with design considerations to follow) to achieve global leadership.
+
+<br clear="right"/>
 
 ## Tools
 
