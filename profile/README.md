@@ -22,7 +22,7 @@ Welcome to the Formal Methods and Intelligent Design Laboratory (**FORMiND Lab**
 
 FORMiND Lab prioritizes **solid end-to-end improvements** in hardware design and verification, moving beyond paper/slide-only "breakthroughs". Ultimately, our goal is to empower China's domestic hardware formal verification tools (with design considerations to follow) to achieve global leadership.
 
-## Open-Source Tools
+## Tools
 
 | Project | Description |
 | :--- | :--- |
@@ -30,13 +30,18 @@ FORMiND Lab prioritizes **solid end-to-end improvements** in hardware design and
 | [**NetX**](https://github.com/FORMiND-Lab/NetX) | An agent infrastructure that helps LLMs understand gate-level hardware circuits — lifting netlists into compact, formally verified behavioral RTL. |
 | [**Arisca**](https://github.com/FORMiND-Lab/arisca) | A parameterized Symbolic Computer Algebra (SCA) verification framework for gate-level arithmetic circuits including multipliers, adders, and MAC units. *(with CURE Lab, CUHK)* |
 
-## Research Artifacts & Benchmarks
+## Research
 
 | Project | Description |
 | :--- | :--- |
 | [**SECL**](https://github.com/FORMiND-Lab/SECL) | Code, pretrained checkpoints, and paired AIG dataset for learning functional representations of Boolean circuits from SAT-proved signed equivalences. *(IWLS 2026)* |
 | [**ReCAP**](https://github.com/FORMiND-Lab/ReCAP) | A research prototype (ABC extension) for multi-property hardware bug hunting via similarity-guided counterexample relaying. *(DATE 2027)* |
 | [**BEAM**](https://github.com/FORMiND-Lab/BEAM) | The binary artifact for verifying arithmetic multipliers with symbolic computer algebra and state-aware beam search. *(DATE 2027)* |
+
+## Benchmarks
+
+| Project | Description |
+| :--- | :--- |
 | [**Multiplier-Benchmark**](https://github.com/FORMiND-Lab/Multiplier-Benchmark) | A collection of 64×64 arithmetic multiplier benchmarks in AIG format for evaluating logic synthesis and formal verification. *(with CURE Lab, CUHK)* |
 | [**CV-FPU-FORMAL**](https://github.com/FORMiND-Lab/CV-FPU-FORMAL) | A unified Verilator co-simulation and formal verification workflow for OpenHW `cvfpu` FP32/FP16 FMA units. |
 
