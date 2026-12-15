@@ -26,17 +26,17 @@ FORMiND Lab prioritizes **solid end-to-end improvements** in hardware design and
 
 | Project | Description |
 | :--- | :--- |
-| [**EquivFusion**](https://github.com/FORMiND-Lab/EquivFusion) | A CIRCT/MLIR-based toolchain unifying equivalence checking from algorithmic models (PyTorch / C++) and RTL to gate-level netlists. *(FSE 2026 Tool Demo)* |
 | [**NetX**](https://github.com/FORMiND-Lab/NetX) | An agent infrastructure that helps LLMs understand gate-level hardware circuits — lifting netlists into compact, formally verified behavioral RTL. |
 | [**Arisca**](https://github.com/FORMiND-Lab/arisca) | A parameterized Symbolic Computer Algebra (SCA) verification framework for gate-level arithmetic circuits including multipliers, adders, and MAC units. *(with CURE Lab, CUHK)* |
+| [**EquivFusion**](https://github.com/FORMiND-Lab/EquivFusion) | A CIRCT/MLIR-based toolchain unifying equivalence checking from algorithmic models (PyTorch / C++) and RTL to gate-level netlists. *(FSE 2026 Tool Demo)* |
 
 ## Research
 
 | Project | Description |
 | :--- | :--- |
-| [**SECL**](https://github.com/FORMiND-Lab/SECL) | Code, pretrained checkpoints, and paired AIG dataset for learning functional representations of Boolean circuits from SAT-proved signed equivalences. *(IWLS 2026)* |
 | [**ReCAP**](https://github.com/FORMiND-Lab/ReCAP) | A research prototype (ABC extension) for multi-property hardware bug hunting via similarity-guided counterexample relaying. *(DATE 2027)* |
 | [**BEAM**](https://github.com/FORMiND-Lab/BEAM) | The binary artifact for verifying arithmetic multipliers with symbolic computer algebra and state-aware beam search. *(DATE 2027)* |
+| [**SECL**](https://github.com/FORMiND-Lab/SECL) | Code, pretrained checkpoints, and paired AIG dataset for learning functional representations of Boolean circuits from SAT-proved signed equivalences. *(IWLS 2026)* |
 
 ## Benchmarks
 
