@@ -1,26 +1,46 @@
-# FORMiND Lab
+<div align="center">
+  <a href="https://formind.netlify.app/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/formind-wordmark-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/formind-wordmark-light.svg">
+      <img src="assets/formind-wordmark-light.svg" alt="FORMiND" width="320">
+    </picture>
+  </a>
 
-The **Formal Methods and Intelligent Design Laboratory** develops tools for hardware formal verification and applies AI to electronic design automation (EDA). We work on checking equivalence across algorithmic models, RTL, and gate-level netlists, finding bugs across multiple hardware properties, and learning how logic circuits behave.
+  <h3>Formal Methods and Intelligent Design Laboratory</h3>
 
-The lab is led by Dr. Min Li and affiliated with the National EDA Innovation Center (NCTIEDA) and the School of Integrated Circuits at Southeast University.
+  <p>
+    <a href="https://formind.netlify.app/"><img src="https://img.shields.io/badge/Website-formind.netlify.app-5794BA?style=flat-square&labelColor=191E2B" alt=""></a>
+  </p>
+</div>
 
-[Lab website](https://formind.netlify.app/) · [Research and publications](https://formind.netlify.app/#research) · [People](https://formind.netlify.app/#people)
+---
 
-## Tools
+## About Us
 
-| Project | What you'll find |
-| --- | --- |
-| [EquivFusion](https://github.com/FORMiND-Lab/EquivFusion) | A CIRCT/MLIR-based toolchain for equivalence checking from algorithmic models to netlists. (FSE 2026 Tool Demo) |
-| [NetX](https://github.com/FORMiND-Lab/NetX) | An agent-assisted tool that recovers behavioral RTL from combinational gate-level netlists and formally checks its equivalence. |
+The **Formal Methods and Intelligent Design Laboratory (FORMiND Lab)** develops formal verification tools for hardware and applies AI to electronic design automation (EDA). We focus on solid, end-to-end advances across the hardware design and verification stack — checking equivalence across algorithmic models, RTL, and gate-level netlists, scaling multi-property bug hunting and arithmetic datapath proofs, and learning how logic circuits behave.
 
-## Papers and research artifacts
+Led by [Dr. Min Li](https://formind.netlify.app/author/li-min-%E6%9D%8E%E6%97%BB/), FORMiND Lab is jointly affiliated with the [National EDA Innovation Center (NCTIEDA)](https://www.nctieda.com/) and the [School of Integrated Circuits at Southeast University](https://ic.seu.edu.cn/), based in Nanjing and Shenzhen, China.
 
-| Project | What you'll find |
-| --- | --- |
-| [SECL](https://github.com/FORMiND-Lab/SECL) | Code and data for learning functional representations of Boolean circuits from SAT-proven signed equivalences. (IWLS 2026) |
-| [ReCAP](https://github.com/FORMiND-Lab/ReCAP) | A research prototype for multi-property hardware bug finding that reuses counterexamples across properties. (DATE 2027) |
-| [BEAM](https://github.com/FORMiND-Lab/BEAM) | The binary artifact for verifying arithmetic multipliers with symbolic computer algebra and beam search. (DATE 2027) |
+## Open-Source Tools
 
-## Get in touch
+| Project | Description |
+| :--- | :--- |
+| [**EquivFusion**](https://github.com/FORMiND-Lab/EquivFusion) | A CIRCT/MLIR-based toolchain unifying equivalence checking from algorithmic models (PyTorch / C++) and RTL to gate-level netlists. *(FSE 2026 Tool Demo)* |
+| [**NetX**](https://github.com/FORMiND-Lab/NetX) | An agent infrastructure that helps LLMs understand gate-level hardware circuits — lifting netlists into compact, formally verified behavioral RTL. |
+| [**Arisca**](https://github.com/FORMiND-Lab/arisca) | A parameterized Symbolic Computer Algebra (SCA) verification framework for gate-level arithmetic circuits including multipliers, adders, and MAC units. *(with CURE Lab, CUHK)* |
 
-For project questions or bug reports, open an issue in the relevant repository. For research collaboration or student opportunities, see the [lab contact page](https://formind.netlify.app/#contact).
+## Research Artifacts & Benchmarks
+
+| Project | Description |
+| :--- | :--- |
+| [**SECL**](https://github.com/FORMiND-Lab/SECL) | Code, pretrained checkpoints, and paired AIG dataset for learning functional representations of Boolean circuits from SAT-proved signed equivalences. *(IWLS 2026)* |
+| [**ReCAP**](https://github.com/FORMiND-Lab/ReCAP) | A research prototype (ABC extension) for multi-property hardware bug hunting via similarity-guided counterexample relaying. *(DATE 2027)* |
+| [**BEAM**](https://github.com/FORMiND-Lab/BEAM) | The binary artifact for verifying arithmetic multipliers with symbolic computer algebra and state-aware beam search. *(DATE 2027)* |
+| [**Multiplier-Benchmark**](https://github.com/FORMiND-Lab/Multiplier-Benchmark) | A collection of 64×64 arithmetic multiplier benchmarks in AIG format for evaluating logic synthesis and formal verification. *(with CURE Lab, CUHK)* |
+| [**CV-FPU-FORMAL**](https://github.com/FORMiND-Lab/CV-FPU-FORMAL) | A unified Verilator co-simulation and formal verification workflow for OpenHW `cvfpu` FP32/FP16 FMA units. |
+
+## Contact
+
+- **Project questions & bug reports**: Please open an issue in the relevant repository.
+- **Research collaboration & prospective students**: Contact **Dr. Min Li** at [`min.li@seu.edu.cn`](mailto:min.li@seu.edu.cn).
