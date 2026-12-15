@@ -18,9 +18,9 @@
 
 ## About Us
 
-The **Formal Methods and Intelligent Design Laboratory (FORMiND Lab)** develops formal verification tools for hardware and applies AI to electronic design automation (EDA). We focus on solid, end-to-end advances across the hardware design and verification stack — checking equivalence across algorithmic models, RTL, and gate-level netlists, scaling multi-property bug hunting and arithmetic datapath proofs, and learning how logic circuits behave.
+Welcome to the Formal Methods and Intelligent Design Laboratory (**FORMiND Lab**), led by [Prof. Min Li](https://formind.netlify.app/author/li-min-%E6%9D%8E%E6%97%BB/). Established in June 2025, FORMiND Lab is affiliated with both [NCTIEDA](https://www.nctieda.com/) and the [School of Integrated Circuits at Southeast University](https://ic.seu.edu.cn/); our research group is primarily based in Nanjing and Shenzhen, China.
 
-Led by [Dr. Min Li](https://formind.netlify.app/author/li-min-%E6%9D%8E%E6%97%BB/), FORMiND Lab is jointly affiliated with the [National EDA Innovation Center (NCTIEDA)](https://www.nctieda.com/) and the [School of Integrated Circuits at Southeast University](https://ic.seu.edu.cn/), based in Nanjing and Shenzhen, China.
+FORMiND Lab prioritizes **solid end-to-end improvements** in hardware design and verification, moving beyond paper/slide-only "breakthroughs". Ultimately, our goal is to empower China's domestic hardware formal verification tools (with design considerations to follow) to achieve global leadership.
 
 ## Open-Source Tools
 
@@ -43,4 +43,4 @@ Led by [Dr. Min Li](https://formind.netlify.app/author/li-min-%E6%9D%8E%E6%97%BB
 ## Contact
 
 - **Project questions & bug reports**: Please open an issue in the relevant repository.
-- **Research collaboration & prospective students**: Contact **Dr. Min Li** at [`min.li@seu.edu.cn`](mailto:min.li@seu.edu.cn).
+- **Research collaboration & prospective students**: Contact **Prof. Min Li** at [`min.li@seu.edu.cn`](mailto:min.li@seu.edu.cn).
