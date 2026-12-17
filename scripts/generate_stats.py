@@ -290,20 +290,27 @@ def assign_levels(counts: Dict[str, int], grid: List[List[Optional[dt.date]]]) -
 
 
 def compute_month_labels(grid: List[List[Optional[dt.date]]]) -> List[Tuple[int, str]]:
-    labels: List[Tuple[int, str]] = []
+    month_starts: List[Tuple[int, str]] = []
     last_month = None
-    last_col = -99
     for w, col in enumerate(grid):
         first_day = next((d for d in col if d is not None), None)
         if first_day is None:
             continue
         m = first_day.month
         if m != last_month:
-            # Avoid overlapping adjacent labels
-            if w - last_col >= 3 and w <= 50:
-                labels.append((w, first_day.strftime("%b")))
-                last_col = w
+            month_starts.append((w, first_day.strftime("%b")))
             last_month = m
+
+    # Drop a short (<3 weeks) leading partial month at col 0 so the first full month (e.g. Jan) is shown cleanly
+    if len(month_starts) >= 2 and (month_starts[1][0] - month_starts[0][0]) < 3:
+        month_starts.pop(0)
+
+    labels: List[Tuple[int, str]] = []
+    last_col = -99
+    for w, name in month_starts:
+        if w - last_col >= 3 and w <= 50:
+            labels.append((w, name))
+            last_col = w
     return labels
 
 
