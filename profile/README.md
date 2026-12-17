@@ -16,6 +16,14 @@ FORMiND Lab prioritizes **solid end-to-end improvements** in hardware design and
 
 <br clear="right"/>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg">
+    <img src="assets/stats-light.svg" alt="FORMiND-Lab GitHub Stats" width="100%">
+  </picture>
+</p>
+
 ## Tools
 
 | Project | Description |
